@@ -84,6 +84,16 @@ Or drag any PNG/GIF from the unzipped folders onto a key.
 - **Monetised streams?** Yes. See [LICENSE.txt](LICENSE.txt).
 - **Re-upload or include in my own pack?** No — please share the link to this page instead.
 
+## More packs
+
+Browse all packs on the **[showcase site](https://srdjankotarlic.github.io/stream-deck-icon-packs/)**. Each one has a free 20-key starter.
+
+| Pack | Made for |
+|---|---|
+| [North Pole Control: Christmas](https://github.com/srdjankotarlic/north-pole-control) | Christmas and holiday streams |
+| [On Air Control: Resolume Arena](https://github.com/srdjankotarlic/on-air-control-resolume) | VJs and live visuals |
+| [On Air Control: vMix](https://github.com/srdjankotarlic/on-air-control-vmix) | vMix live production |
+
 ## Licence
 
 Free Starter: [LICENSE.txt](LICENSE.txt). Full edition: separate end-user licence included in the package.
