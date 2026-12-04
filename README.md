@@ -60,7 +60,7 @@
 
 ![All 120 keys (preview)](preview/full_120_preview.png)
 
-**How to get it:** the full edition is delivered through a private GitHub repository. Purchase details are on the author's [GitHub Sponsors page](https://github.com/sponsors/srdjankotarlic) — after the one-time sponsorship for this pack, you get a read-only invitation to the download repository.
+**How to get it — $9 one-time (launch price):** choose the **$9 one time** tier on [GitHub Sponsors](https://github.com/sponsors/srdjankotarlic). After payment you get a read-only invitation to the private download repository (personal GitHub account; delivery may take some time). No subscription.
 
 ## Install in 60 seconds
 
